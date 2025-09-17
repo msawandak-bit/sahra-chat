@@ -1,0 +1,25 @@
+sahra-chat/
+ ├─ app/
+ │   ├─ layout.tsx
+ │   ├─ page.tsx
+ │   ├─ globals.css
+ │   ├─ auth/page.tsx
+ │   ├─ (admin)/admin/page.tsx
+ │   ├─ (admin)/admin/users/page.tsx
+ │   └─ api/
+ │       ├─ livekit/token/route.ts
+ │       └─ auth/signout/route.ts
+ ├─ components/
+ │   ├─ ChatRoom.tsx
+ │   ├─ MessageList.tsx
+ │   ├─ RoomList.tsx
+ │   └─ AdminPanel.tsx
+ ├─ lib/
+ │   └─ supabaseClient.ts
+ ├─ package.json
+ ├─ next.config.mjs
+ ├─ tailwind.config.ts
+ ├─ postcss.config.js    
+ └─ tsconfig.json
+
+  
